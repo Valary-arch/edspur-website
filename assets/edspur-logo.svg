@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 140" role="img" aria-labelledby="title desc">
+<title id="title">EdSpur logo</title><desc id="desc">A forward-moving geometric mark with an integrated letter E, followed by the EdSpur wordmark.</desc>
+<defs>
+  <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#27B3A5"/><stop offset="1" stop-color="#168C88"/></linearGradient>
+</defs>
+<g transform="translate(8 14)">
+  <path d="M12 56 L66 8 H118 L80 44 H145 L104 80 H80 L118 116 H66 Z" fill="#172C45"/>
+  <path d="M45 56 L78 27 H103 L73 55 H119 L91 80 H73 L103 108 H78 Z" fill="url(#teal)"/>
+  <path d="M57 45 H96 V56 H69 V65 H91 V76 H69 V85 H96 V96 H57 Z" fill="#F3F5F4"/>
+  <path d="M118 56 L145 56 L108 92 L91 92 Z" fill="#E7A944"/>
+</g>
+<text x="174" y="82" font-family="Manrope, Arial, sans-serif" font-size="58" font-weight="800" letter-spacing="-2" fill="#172C45">Ed<tspan fill="#168C88">Spur</tspan></text>
+<text x="178" y="111" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="2.4" fill="#536477">LEARNING. LEADERSHIP. PERFORMANCE.</text>
+</svg>
